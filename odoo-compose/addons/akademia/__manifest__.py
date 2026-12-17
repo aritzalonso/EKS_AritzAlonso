@@ -13,6 +13,8 @@ ikastaroak, saioak eta asistentzia.
     'depends': ['base'],
     'data': [
         'security/ir.model.access.csv',
+        'views/akademia_ikastaroa_views.xml',
+        'data/akademia_ikastaroa_data.xml',
     ],
     'application': True,
 }
